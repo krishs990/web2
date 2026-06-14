@@ -1,0 +1,80 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Helvetica Neue', sans-serif;
+    background: #0d0d0d;
+    color: white;
+    scroll-behavior: smooth;
+  }
+  
+  .navbar {
+    padding: 2rem;
+    text-align: center;
+    background: transparent;
+  }
+  
+  .logo {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+  }
+  
+  .hero {
+    padding: 10vh 10vw;
+    text-align: center;
+  }
+  
+  .hero-heading {
+    font-size: 3rem;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.2;
+  }
+  
+  .hero-subtext {
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    opacity: 0.7;
+  }
+  
+  .projects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 5vw;
+  }
+  
+  .project-card {
+    background: #1a1a1a;
+    padding: 1rem;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, opacity 0.6s ease;
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  
+  .project-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+  }
+  
+  .project-card h3 {
+    font-size: 1.3rem;
+    color: white;
+  }
+  
+  .footer {
+    text-align: center;
+    padding: 2rem;
+    background: #111;
+    color: #999;
+    font-size: 0.9rem;
+  }
+  

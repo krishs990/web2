@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krish's Personal Web</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0e0e0e;
+      color: white;
+    }
+
+    .navbar {
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .logo {
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    .hero {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .hero-heading {
+      font-size: 2.5rem;
+    }
+
+    .hero-subtext {
+      margin-top: 1rem;
+      font-size: 1.2rem;
+      opacity: 0.7;
+    }
+
+    .music-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 3rem;
+      padding: 4rem 2rem;
+    }
+
+    .vinyl-player {
+      width: 300px;
+      height: 300px;
+      background: url('picture-disk.png') no-repeat center/cover;
+      border-radius: 50%;
+      animation: spin 5s linear infinite;
+      cursor: pointer;
+    }
+
+    .intro {
+      max-width: 400px;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .intro h3 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+
+    @keyframes spin {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <h1 class="logo">Krish</h1>
+  </header>
+
+  <section class="hero">
+    <h2 class="hero-heading">Just a student</h2>
+    <p class="hero-subtext">WSP</p>
+  </section>
+
+  <section class="music-section">
+    <div class="vinyl-player" id="vinyl"></div>
+    
+    <audio id="music" src="song.mp3" preload="auto"></audio>
+    
+    <div class="intro">
+      <h3>Hi, I'm Krish</h3>
+      <p>A 17 year old student passionate about tech, creativity, and self growth. Welcome to my space on the internet.</p>
+    </div>
+  </section>
+
+  <script>
+    const vinyl = document.getElementById('vinyl');
+    const music = document.getElementById('music');
+
+    vinyl.addEventListener('mouseenter', () => {
+      music.play();
+    });
+
+    vinyl.addEventListener('mouseleave', () => {
+      music.pause();
+      music.currentTime = 0;
+    });
+  </script>
+
+</body>
+</html>
